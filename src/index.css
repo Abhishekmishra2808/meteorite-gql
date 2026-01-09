@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'Roboto Mono', monospace;
+  
+  /* Pitch black theme */
+  --color-background: 0 0% 0%;
+  --color-foreground: 0 0% 98%;
+  
+  --color-card: 0 0% 5%;
+  --color-card-foreground: 0 0% 98%;
+  
+  --color-popover: 0 0% 5%;
+  --color-popover-foreground: 0 0% 98%;
+  
+  --color-primary: 0 0% 98%;
+  --color-primary-foreground: 0 0% 0%;
+  
+  --color-secondary: 0 0% 15%;
+  --color-secondary-foreground: 0 0% 98%;
+  
+  --color-muted: 0 0% 15%;
+  --color-muted-foreground: 0 0% 70%;
+  
+  --color-accent: 0 0% 15%;
+  --color-accent-foreground: 0 0% 98%;
+  
+  --color-destructive: 0 84.2% 60.2%;
+  --color-destructive-foreground: 0 0% 98%;
+  
+  --color-border: 0 0% 20%;
+  --color-input: 0 0% 20%;
+  --color-ring: 0 0% 83.1%;
+  
+  --radius: 0.5rem;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-mono);
+}
